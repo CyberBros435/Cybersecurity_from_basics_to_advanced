@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A clear seven-phase cybersecurity learning roadmap with live 1-on-1 mentoring, labs and projects from Cyber Bro's.">
+<title>Cybersecurity Foundations | Cyber Bro's</title>
+<style>
+:root{--black:#111312;--green:#a4e64c;--green2:#79b82d;--text:#20251f;--muted:#667064;--line:#e1e7dc;--pale:#f4f8ef;--white:#fff;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif;background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{background:var(--black);color:#fff;border-bottom:3px solid var(--green)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;width:205px;max-height:55px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:22px;font-size:14px}.navlinks a:hover{color:var(--green)}.button{display:inline-block;background:var(--green);color:#121610;font-weight:700;font-size:14px;padding:12px 18px;border-radius:4px}.button:hover{background:#b9f276}
+.hero{background:var(--black);color:#fff;padding:70px 0 62px}.heroGrid{display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:bold}.hero h1{font-size:clamp(38px,5vw,58px);line-height:1.08;letter-spacing:-1.8px;margin:15px 0}.hero h1 span{color:var(--green)}.hero p{max-width:650px;color:#d2d7d0;font-size:17px;margin:0 0 25px}.heroCard{border:1px solid #ffffff2b;border-left:4px solid var(--green);padding:22px;background:#ffffff08}.heroCard h2{font-size:19px;margin:0 0 15px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stats div{padding:11px;background:#ffffff0c}.stats b{display:block;color:var(--green);font-size:19px}.stats span{font-size:12px;color:#d0d5cf}
+.quick{border-bottom:1px solid var(--line);background:#fafbf9}.quickGrid{display:grid;grid-template-columns:repeat(4,1fr)}.quickItem{padding:17px 15px;border-right:1px solid var(--line)}.quickItem:last-child{border:0}.quickItem b{display:block;font-size:14px}.quickItem span{font-size:12px;color:var(--muted)}
+section{padding:66px 0}.sectionTop{max-width:700px;margin-bottom:27px}.tag{font-size:11px;color:#548b1c;font-weight:bold;letter-spacing:.12em;text-transform:uppercase}.sectionTop h2{font-size:clamp(27px,3.6vw,38px);line-height:1.16;margin:8px 0;color:var(--black);letter-spacing:-.7px}.sectionTop p{margin:0;color:var(--muted)}
+.problem{background:#f7f8f6}.simpleGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.simple{padding:18px;background:#fff;border:1px solid var(--line);border-radius:5px}.simple h3{font-size:15px;margin:0 0 5px}.simple p{font-size:13px;color:var(--muted);margin:0}.callout{margin-top:17px;padding:16px 18px;background:var(--pale);border-left:4px solid var(--green2);font-size:14px}
+.howGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.how{padding:18px 14px;background:var(--pale);border:1px solid var(--line)}.how b{display:block;font-size:14px}.how span{font-size:13px;color:var(--muted)}
+.roadmap{background:#f7f8f6}.phaseList{display:grid;gap:9px}.phase{background:#fff;border:1px solid var(--line);border-radius:4px}.phase summary{cursor:pointer;list-style:none;padding:15px 17px;font-weight:bold;display:flex;gap:13px;align-items:center}.phase summary::-webkit-details-marker{display:none}.phase summary:after{content:"+";margin-left:auto;color:#548b1c;font-size:22px;font-weight:normal}.phase[open] summary:after{content:"−"}.num{background:var(--pale);color:#4f811f;padding:6px 9px;font-size:12px}.phaseBody{padding:0 18px 16px 61px;color:var(--muted);font-size:13px}.phaseBody p{margin:0 0 8px}.practice{font-size:12px;color:#4f811f}
+.includedGrid{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}.includedItem{padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}.includedItem b{color:var(--black)}.check{color:#5b9722;font-weight:bold;margin-right:8px}
+.outcomes{background:var(--black);color:white}.outcomes .sectionTop h2{color:white}.outcomes .sectionTop p{color:#c7cec3}.outList{display:grid;grid-template-columns:1fr 1fr;gap:12px 30px}.outList div{padding:12px 0;border-bottom:1px solid #ffffff24;color:#e0e5dc;font-size:14px}.outList div:before{content:"✓";color:var(--green);font-weight:bold;margin-right:10px}
+.extras{background:#f7f8f6}.extras p{font-size:14px;color:var(--muted)}.faq details{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;list-style:none;padding:15px 0;font-weight:bold}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";float:right;color:#548b1c;font-size:20px}.faq details[open] summary:after{content:"−"}.faq details p{font-size:14px;color:var(--muted);margin:0;padding:0 25px 15px 0}
+.cta{background:var(--black);color:#fff;text-align:center;padding:58px 0}.cta h2{font-size:32px;line-height:1.2;margin:8px auto 12px;max-width:650px}.cta p{color:#cbd2c7;max-width:620px;margin:0 auto 22px;font-size:14px}.ctaLinks{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:20px;font-size:13px;color:#d6ddd1}.ctaLinks a:hover{color:var(--green)}footer{background:#090b09;color:#9ca597;padding:18px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks a:not(.button){display:none}.heroGrid{grid-template-columns:1fr;gap:25px}.simpleGrid{grid-template-columns:1fr 1fr}.quickGrid{grid-template-columns:1fr 1fr}.quickItem:nth-child(2){border-right:0}.quickItem:nth-child(-n+2){border-bottom:1px solid var(--line)}.howGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.wrap{width:calc(100% - 30px)}.brand img{width:165px}.hero{padding:52px 0}.hero h1{font-size:40px}.simpleGrid,.includedGrid,.outList{grid-template-columns:1fr}.howGrid{grid-template-columns:1fr 1fr}section{padding:50px 0}.cta h2{font-size:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><img src="logo.jpg" alt="Cyber Bro's"></a>
+<nav class="navlinks"><a href="#roadmap">Roadmap</a><a href="#included">What's included</a><a href="#faq">FAQ</a><a class="button" href="https://www.fiverr.com/mudasirzia332/mentor-you-in-cybersecurity-from-scratch-with-roadmap-labs-and-projects" target="_blank" rel="noopener">View Fiverr Gig</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap heroGrid">
+<div><div class="eyebrow">Live 1-on-1 Cybersecurity Mentoring</div><h1>Learn cybersecurity.<br><span>Know what to do next.</span></h1><p>A clear, beginner-friendly learning path with seven phases, live sessions, practical labs and guided projects. Start from your current level and learn in a sensible order.</p><a class="button" href="https://www.fiverr.com/mudasirzia332/mentor-you-in-cybersecurity-from-scratch-with-roadmap-labs-and-projects" target="_blank" rel="noopener">See the Fiverr Gig →</a></div>
+<aside class="heroCard"><h2>Program at a glance</h2><div class="stats"><div><b>7</b><span>Learning phases</span></div><div><b>1-on-1</b><span>Live sessions</span></div><div><b>90 days</b><span>Standard duration</span></div><div><b>45 days</b><span>Fast option</span></div></div></aside>
+</div></section>
+<div class="quick"><div class="wrap quickGrid"><div class="quickItem"><b>Start at your level</b><span>Short level check first</span></div><div class="quickItem"><b>Learn step by step</b><span>Topics in a clear order</span></div><div class="quickItem"><b>Practise as you learn</b><span>Labs and guided tasks</span></div><div class="quickItem"><b>Build your work</b><span>Projects and GitHub</span></div></div></div>
+
+<section class="problem"><div class="wrap"><div class="sectionTop"><div class="tag">Why this program</div><h2>It's easy to get lost when you don't have a plan.</h2><p>Beginners often find plenty of tutorials, but still don't know what to learn first or how to practise.</p></div>
+<div class="simpleGrid"><article class="simple"><h3>No clear roadmap</h3><p>You are unsure what topic comes next.</p></article><article class="simple"><h3>No learning order</h3><p>You don't know what to learn first.</p></article><article class="simple"><h3>Only watching tutorials</h3><p>You need hands-on practice too.</p></article><article class="simple"><h3>No one to ask</h3><p>You get stuck when something is unclear.</p></article><article class="simple"><h3>No project direction</h3><p>You need help choosing and documenting work.</p></article><article class="simple"><h3>Unclear next steps</h3><p>You need a better idea of where to go after the basics.</p></article></div>
+<div class="callout">This program gives you a learning sequence, live guidance and practical work to help you make steady progress.</div>
+</div></section>
+
+<section><div class="wrap"><div class="sectionTop"><div class="tag">How learning works</div><h2>Four simple steps in every phase.</h2><p>Understand a topic, practise it, apply it and review what you have learned.</p></div><div class="howGrid"><div class="how"><b>1. Learn</b><span>Clear explanations of the topic.</span></div><div class="how"><b>2. Practise</b><span>Try the concept yourself.</span></div><div class="how"><b>3. Apply</b><span>Complete labs and guided tasks.</span></div><div class="how"><b>4. Review</b><span>Projects and a phase test.</span></div></div></div></section>
+
+<section class="roadmap" id="roadmap"><div class="wrap"><div class="sectionTop"><div class="tag">The roadmap</div><h2>Seven phases, from computer basics to operating systems.</h2><p>Open a phase to see its topics and practice. Topics you already know can be skipped after the starting-level check.</p></div>
+<div class="phaseList">
+<details class="phase" open><summary><span class="num">01</span>Computer Fundamentals</summary><div class="phaseBody"><p>How computers work: hardware, software, binary, files and file systems, basic troubleshooting and safe habits.</p><span class="practice">Practice: TryHackMe / Hack The Box where suitable • Phase test and report</span></div></details>
+<details class="phase"><summary><span class="num">02</span>Cybersecurity Fundamentals</summary><div class="phaseBody"><p>CIA and DAD triads, threats and risk, attacks, malware types, OWASP overview, authentication, cryptography basics, defensive tools, incident response, ethics and law.</p><span class="practice">Practice: Guided labs where suitable • Phase test and report • Free fundamentals certificate</span></div></details>
+<details class="phase"><summary><span class="num">03</span>Networking and Network Tools</summary><div class="phaseBody"><p>Topologies, IP addressing, OSI and TCP/IP, DNS, DHCP, NAT, handshakes, network attacks and defence, ping, tracert, netstat, Wireshark and Nmap basics.</p><span class="practice">Practice: Guided labs where suitable • Phase test and report • Free Cisco networking course</span></div></details>
+<details class="phase"><summary><span class="num">04</span>CMD, PowerShell and Bash</summary><div class="phaseBody"><p>Command structure, files, processes, users and permissions, batch files, PowerShell scripting and an introduction to Bash.</p><span class="practice">Practice: Guided labs where suitable • Phase test and report</span></div></details>
+<details class="phase"><summary><span class="num">05</span>Web Development and Web Security</summary><div class="phaseBody"><p>HTML, CSS, JavaScript, how the web works, OWASP Top 10, XSS, SQL injection, CSRF, security headers and GitHub basics.</p><span class="practice">Practice: Guided labs where suitable • Phase test and report • SoloLearn HTML, CSS and JavaScript</span></div></details>
+<details class="phase"><summary><span class="num">06</span>Python</summary><div class="phaseBody"><p>Core Python, OOP, files and errors, regular expressions, APIs, security scripting and small command-line tools.</p><span class="practice">Practice: Phase test and report • SoloLearn Python</span></div></details>
+<details class="phase"><summary><span class="num">07</span>Operating Systems</summary><div class="phaseBody"><p>Windows, Event Viewer, Linux file system and commands, permissions, services, logs, a macOS overview and advanced command-line tools.</p><span class="practice">Practice: Guided labs where suitable • Phase test and report • Free OS or Linux course</span></div></details>
+</div></div></section>
+
+<section id="included"><div class="wrap"><div class="sectionTop"><div class="tag">What's included</div><h2>What support do you receive?</h2><p>Here is what is covered as part of the program.</p></div><div class="includedGrid">
+<div class="includedItem"><span class="check">✓</span><b>Live 1-on-1 sessions</b> — Interactive lessons with questions and discussion. No recorded lectures.</div>
+<div class="includedItem"><span class="check">✓</span><b>Personal level check</b> — Start from your current knowledge.</div>
+<div class="includedItem"><span class="check">✓</span><b>Guided labs</b> — TryHackMe and Hack The Box where suitable.</div>
+<div class="includedItem"><span class="check">✓</span><b>Projects and GitHub</b> — Build projects and document your work.</div>
+<div class="includedItem"><span class="check">✓</span><b>Free certificate guidance</b> — Find suitable options where available.</div>
+<div class="includedItem"><span class="check">✓</span><b>Phase tests and report</b> — Review progress after each phase.</div>
+<div class="includedItem"><span class="check">✓</span><b>Portfolio guidance</b> — Present your projects clearly.</div>
+<div class="includedItem"><span class="check">✓</span><b>Internship support</b> — Support toward suitable opportunities for strong performers, based on performance and availability.</div>
+</div></div></section>
+
+<section class="outcomes"><div class="wrap"><div class="sectionTop"><div class="tag">Learning outcomes</div><h2>What you can work toward.</h2><p>The goal is to build a foundation you can continue developing.</p></div><div class="outList">
+<div>Computer, cybersecurity, networking and operating-system foundations</div><div>Python programming and problem-solving skills</div><div>Introductory web security testing knowledge</div><div>Free certificates where suitable options exist</div><div>A portfolio built from your own practical work</div><div>A clearer view of cybersecurity domains and possible next steps</div>
+</div></div></section>
+
+<section class="extras"><div class="wrap"><div class="sectionTop"><div class="tag">Optional extras</div><h2>Additional support if you need it.</h2></div><p><b>Additional lessons:</b> Add more one-hour lessons.</p><p><b>1-on-1 discussion:</b> Discuss the complete course, learning plan, topics, practical work, projects and expected results in one hour.</p><p><b>Three-day demo sessions:</b> Experience the teaching style across three days.</p><p><b>Extra-fast delivery:</b> Complete the program in 45 days instead of 90.</p></div></section>
+
+<section class="faq" id="faq"><div class="wrap"><div class="sectionTop"><div class="tag">FAQ</div><h2>Questions before you begin.</h2></div>
+<details><summary>Do I need a degree or previous experience?</summary><p>No. We start with your current level.</p></details>
+<details><summary>How long does the program take?</summary><p>Up to 90 days. A 45-day fast option is available.</p></details>
+<details><summary>Are sessions recorded?</summary><p>No. Sessions are live and interactive.</p></details>
+<details><summary>Which language do you teach in?</summary><p>English first. Urdu is also available.</p></details>
+<details><summary>What do I need?</summary><p>A computer and a stable internet connection.</p></details>
+<details><summary>Is a job or internship guaranteed?</summary><p>No. The program provides learning, practical work and guidance. Opportunities depend on performance and availability.</p></details>
+</div></section>
+
+<section class="cta"><div class="wrap"><div class="eyebrow">Cyber Bro's</div><h2>Ready to start learning with a clear plan?</h2><p>Review the Fiverr gig for package details and available extras. You can message us before ordering to discuss your starting level and learning goals.</p><a class="button" href="https://www.fiverr.com/mudasirzia332/mentor-you-in-cybersecurity-from-scratch-with-roadmap-labs-and-projects" target="_blank" rel="noopener">View the Fiverr Gig →</a><div class="ctaLinks"><a href="https://www.fiverr.com/users/mudasirzia332" target="_blank" rel="noopener">Fiverr Profile</a><a href="mailto:ziamudasir744@gmail.com">ziamudasir744@gmail.com</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Cyber Bro's</span><span>Keep learning. Keep growing.</span></div></footer>
+</body></html>
